@@ -1,0 +1,30 @@
+aid: neulume-ai
+name: NeuLume
+description: 'NeuLume is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/neulume-ai/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-25'
+modified: '2026-12-25'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://ocr.neulume.ai/
+- type: Documentation
+  url: https://ocr.neulume.ai/en/developers/
+x-submission-notes: 'OWNER SUBMISSION. NeuLume Batch OCR API v1 by Stellwick Labs LLC (NeuLume): batch
+  OCR for up to 1,000 images/screenshots with XLSX/JSONL export, plus burned-in video subtitle extraction
+  to SRT/WebVTT. Local stdio MCP connector: PyPI neulume-ocr-mcp, Official MCP Registry io.github.neulume/neulume-ocr-mcp.
+  Free trial (no login); pay-as-you-go credit packs from $4.99, no subscription. Contact: [redacted]'
+x-submission-probe: 12-25 root 200, invented path 404; developer docs 200, no OpenAPI
