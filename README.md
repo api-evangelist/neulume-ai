@@ -64,5 +64,135 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-NeuLume is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://ocr.neulume.ai/
+NeuLume provides a batch OCR service that processes up to 1,000 images or video screenshots per request, offering exports in XLSX or JSONL formats. It also extracts burned‑in subtitles from video, delivering results as SRT or WebVTT. The platform includes a free trial without login and pay‑as‑you‑go credit packs starting at $4.99. Documentation, API keys, and SDKs for Python and Node.js are available on the developer portal.
+
+**Areas:** OCR · API
+
+## NeuLume on APIs.io
+
+Everything profiled for NeuLume is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/neulume-ai/](https://apis.io/providers/neulume-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [NeuLume OCR API](https://apis.io/apis/neulume-ai/neulume-ocr-api/) — NeuLume batch OCR API v1 provides endpoints for batch image and video OCR, returning results in XLSX, JSONL, SRT, or WebVTT. Authentication uses Bearer…
+- [NeuLume API](https://apis.io/apis/neulume-ai/neulume-ai-api/) — NeuLume API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-25); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetBatchesIdResultsResponse](https://apis.io/schemas/neulume-ai/neulume-ai-get-batches-id-results-response/)
+- [GetBatchesIdStatusResponse](https://apis.io/schemas/neulume-ai/neulume-ai-get-batches-id-status-response/)
+- [PostApiV1BatchesRequest](https://apis.io/schemas/neulume-ai/neulume-ai-post-api-v1-batches-request/)
+- [PostApiV1Response](https://apis.io/schemas/neulume-ai/neulume-ai-post-api-v1-response/)
+- [PostBatchesRequest](https://apis.io/schemas/neulume-ai/neulume-ai-post-batches-request/)
+- [PostQuoteRequest](https://apis.io/schemas/neulume-ai/neulume-ai-post-quote-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Neulume Ai Context](https://apis.io/jsonld/neulume-ai/neulume-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [NeuLume API Rules](https://apis.io/rules/neulume-ai/neulume-ai-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [NeuLume Authentication](https://apis.io/security/neulume-ai/neulume-ai-authentication/)
+- [NeuLume Domain Security](https://apis.io/security/neulume-ai/neulume-ai-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [NeuLume Plans Pricing](https://apis.io/plans/neulume-ai/neulume-ai-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://ocr.neulume.ai/)
+- [Documentation](https://ocr.neulume.ai/en/developers/)
+- [Pricing](https://ocr.neulume.ai/pricing/)
+- [Support](https://ocr.neulume.ai/help/)
+- [Terms of service](https://ocr.neulume.ai/terms/)
+- [Privacy policy](https://ocr.neulume.ai/privacy/)
+- [Status](https://ocr.neulume.ai/status/)
+
+## API Evangelist rating
+
+**Kin Score 50.5** — developing · rubric 0.43.0 · scored 2026-12-25
+
+| Facet | Score |
+|---|---|
+| Discoverability | 55.4 |
+| Contract quality | 64.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 34.9 |
+| Access clarity | 48.5 |
+
+**Agent readiness 20.5** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 20.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/neulume-ai/](https://apis.io/providers/neulume-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for NeuLume: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/neulume-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
